@@ -1,1 +1,0 @@
-# sberquad-rag-project
